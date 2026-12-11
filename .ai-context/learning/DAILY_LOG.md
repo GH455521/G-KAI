@@ -20,3 +20,29 @@
 
 ### 下一步
 检查本机开发环境，并从 `全栈学习路线/00-学习方法论/00-如何高效学习编程.md` 开始逐项学习。
+
+## 2026-12-11：Git 基础与本地开发环境准备
+
+### Git 学习
+- 围绕 Working Directory、Staging Area、Repository 学习文件状态与提交流程。
+- 学习/练习 `git status`、`git log --oneline`、`git add`、`git commit`、分支切换、远程跟踪分支、`git push -u` 和 `git ls-remote` 等内容。
+- 完成多轮问答与命令纠错；用户随后明确表示结束本轮 Git 知识学习。
+- 已将可追溯的题目和标准答案整理至 `QUIZ_AND_TEST_BANK.md`。
+- 当前判断：Git 基础完成一轮学习，部分概念仍需实际命令复测；不能据此认定已独立掌握全部 Git 工作流。
+- 特别待巩固：`git diff` 与 `git diff --staged` 的比较范围、add/commit 对三个区域的影响。
+
+### 本机环境信息（依据用户在对话中提供的终端输出）
+- macOS：ProductVersion 27.2.1，架构 arm64。
+- Git：2.49.0。
+- Xcode Developer Directory：`/Applications/Xcode.app/Contents/Developer`。
+- Homebrew：6.0.15。
+- Python：曾检测到系统 Python 3.9.6；随后通过 uv 使用/安装 Python 3.12.16（具体项目解释器绑定仍应以本地复核为准）。
+- Node.js：v24.14.0。
+- npm：11.9.0。
+- uv：0.39.7。
+- 本地项目虚拟环境是否已按要求创建为 `g-kai`：待本机命令输出确认，不记录为已完成。
+
+### 项目状态与下一步
+- 正式学习路线 00 章课程仍待开始；Git 属于前置工具学习，不将其误记为 00 章课程完成。
+- 下一步先核实项目目录、虚拟环境及解释器路径，再从 `全栈学习路线/00-学习方法论/00-如何高效学习编程.md` 开始第一个正式小步骤。
+- 本地 Git 工作区状态未由本次远程仓库检查确认。
