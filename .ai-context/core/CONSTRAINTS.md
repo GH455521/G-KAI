@@ -10,8 +10,8 @@
 
 ## 项目约束
 - G-KAI 是唯一项目代码仓库和项目级上下文资料库。
-- 权威上下文目录为仓库根目录 `ai-context/`。
-- 完整规范为 `ai-context/AI_AGENT_MASTER_PROMPT.md`。
+- 权威上下文目录为仓库根目录 `.ai-context/`。
+- 完整规范为 `.ai-context/AI_AGENT_MASTER_PROMPT.md`。
 - 学习路线以指定原始仓库真实文件为准。
 - 技术选型结合当前学习阶段，不提前引入不必要复杂度。
 

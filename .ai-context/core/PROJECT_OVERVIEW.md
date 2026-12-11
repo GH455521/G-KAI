@@ -4,7 +4,7 @@
 - 核对日期：2026-12-10
 - 仓库：`GH455521/G-KAI`
 - 默认工作分支：`main`
-- 项目上下文：`ai-context/`
+- 项目上下文：`.ai-context/`
 
 ## 项目定位
 G-KAI 是长期 AI Agent 全栈工程师学习、项目开发和知识管理工作空间，也是项目代码仓库与项目级上下文资料库。目标是通过项目驱动学习，培养独立分析、设计、开发、调试、测试和部署 AI Agent 产品的能力。
@@ -32,11 +32,11 @@ G-KAI 是长期 AI Agent 全栈工程师学习、项目开发和知识管理工�
 以上是目标规划，不代表功能已经实现。
 
 ## 当前仓库事实
-本次初始化前远程 `ai-context/` 已确认有 `README.md` 和 `AI_AGENT_MASTER_PROMPT.md`。本次新增文件仅为上下文文档。未通过本次远程检查确认本地 clone、工作区状态或业务代码状态。
+本次初始化前远程 `.ai-context/` 已确认有 `README.md` 和 `AI_AGENT_MASTER_PROMPT.md`。本次新增文件仅为上下文文档。未通过本次远程检查确认本地 clone、工作区状态或业务代码状态。
 
 ## 权威资料
-- 完整规范：`ai-context/AI_AGENT_MASTER_PROMPT.md`
-- 上下文入口：`ai-context/README.md`
+- 完整规范：`.ai-context/AI_AGENT_MASTER_PROMPT.md`
+- 上下文入口：`.ai-context/README.md`
 - 学习路线：<https://github.com/Karovia/fullstack-ai-agent-roadmap>
 
 ## 待确认

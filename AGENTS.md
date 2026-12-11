@@ -3,9 +3,9 @@
 适用于 ChatGPT、Claude Code、Codex 等工具。项目事实以本仓库实际内容为准。
 
 ## 权威信息源
-- 项目上下文：`ai-context/`
-- 完整规范：`ai-context/AI_AGENT_MASTER_PROMPT.md`
-- 上下文入口：`ai-context/README.md`
+- 项目上下文：`.ai-context/`
+- 完整规范：`.ai-context/AI_AGENT_MASTER_PROMPT.md`
+- 上下文入口：`.ai-context/README.md`
 
 ## 开始任务前
 1. 阅读完整总控提示词和上下文 README。
@@ -26,5 +26,9 @@
 - 修改后检查 diff 并运行适用测试。
 - 不将密钥、令牌或个人敏感信息写入仓库。
 
+## 测验与测试归档
+- 测验、独立练习和测试题及标准答案统一记录在 `.ai-context/learning/QUIZ_AND_TEST_BANK.md`。
+- 每次执行 `/更新上下文` 必须检查并更新该题库；题干无法逐字恢复时标注“根据对话归纳”。
+
 ## 上下文维护
-根据实际变化更新学习进度、日志、当前任务、交接文档和模块文档。未知内容标记“待确认”。工具专属补充规则放在工具专属文件中，项目事实统一维护在 `ai-context/`。
+根据实际变化更新学习进度、日志、当前任务、交接文档和模块文档。未知内容标记“待确认”。工具专属补充规则放在工具专属文件中，项目事实统一维护在 `.ai-context/`。
