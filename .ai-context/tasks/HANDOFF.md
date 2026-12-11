@@ -19,13 +19,13 @@
 ## 3. 本次变更范围
 新增：
 - 根目录：`AGENTS.md`、`CLAUDE.md`
-- `ai-context/core/`：6 个项目基线文档
-- `ai-context/learning/`：4 个学习文档
-- `ai-context/tasks/`：4 个任务文档
-- `ai-context/memory/`：2 个记录文档
-- `ai-context/modules/`：`MODULE_INDEX.md`
+- `.ai-context/core/`：6 个项目基线文档
+- `.ai-context/learning/`：4 个学习文档
+- `.ai-context/tasks/`：4 个任务文档
+- `.ai-context/memory/`：2 个记录文档
+- `.ai-context/modules/`：`MODULE_INDEX.md`
 
-本次未将现有 `ai-context/README.md` 和 `ai-context/AI_AGENT_MASTER_PROMPT.md` 作为写入目标；未修改原始学习路线仓库；未创建业务代码。
+本次未将现有 `.ai-context/README.md` 和 `.ai-context/AI_AGENT_MASTER_PROMPT.md` 作为写入目标；未修改原始学习路线仓库；未创建业务代码。
 
 ## 4. 仓库与测试状态
 - 远程分支：`main`。
