@@ -4,8 +4,8 @@
 
 ## 2026-12-10：初始化准备检查
 - [x] 检查 G-KAI 远程仓库可访问性。
-- [x] 读取现有 `ai-context/README.md`。
-- [x] 读取完整 `ai-context/AI_AGENT_MASTER_PROMPT.md`。
+- [x] 读取现有 `.ai-context/README.md`。
+- [x] 读取完整 `.ai-context/AI_AGENT_MASTER_PROMPT.md`。
 - [x] 检查学习路线 README、Canvas、模块目录和首篇教程。
 - [x] 形成第一批上下文文件创建方案。
 
