@@ -1,39 +1,31 @@
 # 当前任务
 
-- 更新日期：2026-12-10
-- 状态：上下文初始化已完成；下一阶段待开始
+- 更新日期：2026-12-11
+- 状态：项目上下文初始化已完成；前置 Git 学习完成一轮；正式课程待开始
 - 阶段：00 学习方法论准备
+- 当前教程：`全栈学习路线/00-学习方法论/00-如何高效学习编程.md`
 
-## 目标
-完成 G-KAI 第一批上下文文档初始化；随后从原始学习路线 00 章开始，以每天约 2 小时的小步节奏学习。
+## 当前目标
+核实本地 G-KAI 工作区和项目 Python 虚拟环境状态，然后从原始学习路线 00 章首篇教程开始正式学习。每天约 2 小时，每次只推进一个可验证的小步骤。
 
-## 已完成准备
-- 确认 G-KAI 远程仓库可访问。
-- 读取现有上下文 README 和完整总控提示词。
-- 检查学习路线 README、Canvas、00-09 模块目录和首篇教程。
-- 发现路线 INDEX 与新版 README/实际目录有差异，并记录。
-- 用户授权在 G-KAI main 分支创建第一批缺失上下文文件。
-- 已在 main 分支成功创建 19 个上下文文件，并通过远程 Git tree 确认全部存在。
+## 已完成
+- G-KAI 远程仓库和第一批上下文文档初始化。
+- 完整总控提示词及上下文规则检查。
+- macOS、Git、Homebrew、Python、Node.js、npm、uv 的版本信息已由用户提供终端输出。
+- 完成一轮 Git 基础学习与多轮问答练习；用户明确结束本轮 Git 学习。
+- 建立 `.ai-context/learning/QUIZ_AND_TEST_BANK.md`，归档 Git 练习题与标准答案。
 
-## 本批次范围与结果
-- 根目录：AGENTS.md、CLAUDE.md
-- core：PROJECT_OVERVIEW.md、PROJECT_REQUIREMENTS.md、TECH_STACK.md、ARCHITECTURE.md、DEVELOPMENT_RULES.md、CONSTRAINTS.md
-- learning：LEARNING_ROADMAP.md、LEARNING_PROGRESS.md、DAILY_LOG.md、KNOWLEDGE_GAPS.md
-- tasks：CURRENT_TASK.md、TASK_BACKLOG.md、COMPLETED_TASKS.md、HANDOFF.md
-- memory：DECISIONS.md、KNOWN_ISSUES.md
-- modules：MODULE_INDEX.md
+## 当前学习判断
+- Git 基础：暂记 L2；完成跟随学习和练习，但尚未通过完整无提示独立任务证明 L3。
+- 正式路线 00 章：尚未开始，仍为 L0。
+- Python/JavaScript/前端/后端/数据库/LLM/Agent：尚未开始。
 
-本次仅新增上述文件。现有 `.ai-context/README.md` 和 `.ai-context/AI_AGENT_MASTER_PROMPT.md` 未纳入修改操作。未修改原始学习路线仓库，未创建业务代码。
-
-## 验收结果
-- [x] 19 个目标文件均存在。
-- [x] 现有 README 和 AI_AGENT_MASTER_PROMPT 保留在仓库中，未执行其更新操作。
-- [x] 原始学习路线仓库未写入。
-- [x] 未创建业务代码。
-- [x] 远程 Git tree 复核无缺失。
-- 本地 clone、工作区状态和完整业务代码状态：未检查。
+## 待确认
+- 本地 G-KAI 工作区的真实路径与 `git status` 输出。
+- 项目虚拟环境是否已按要求创建为 `g-kai`，以及激活后 Python 路径。
+- Git diff 与 add/commit 边界的独立复测结果。
 
 ## 下一步
-1. 检查本机操作系统、终端、Git、Python、uv、Node.js 和包管理器。
-2. 从 `全栈学习路线/00-学习方法论/00-如何高效学习编程.md` 推进第一个小步骤。
-3. 根据真实练习更新学习进度和日志。
+1. 在本地项目根目录检查 `pwd`、`git status`、虚拟环境目录和 Python 路径。
+2. 若虚拟环境尚未正确建立，按当前项目配置完成，不改动系统 Python。
+3. 开始首篇教程第一个小步骤，并在完成后记录真实练习与验收证据。
