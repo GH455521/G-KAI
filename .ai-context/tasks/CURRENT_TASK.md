@@ -23,7 +23,7 @@
 - memory：DECISIONS.md、KNOWN_ISSUES.md
 - modules：MODULE_INDEX.md
 
-本次仅新增上述文件。现有 `ai-context/README.md` 和 `ai-context/AI_AGENT_MASTER_PROMPT.md` 未纳入修改操作。未修改原始学习路线仓库，未创建业务代码。
+本次仅新增上述文件。现有 `.ai-context/README.md` 和 `.ai-context/AI_AGENT_MASTER_PROMPT.md` 未纳入修改操作。未修改原始学习路线仓库，未创建业务代码。
 
 ## 验收结果
 - [x] 19 个目标文件均存在。
